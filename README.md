@@ -43,9 +43,9 @@ These are the gestures it starts with. Hold **Option (⌥)** and **Command (⌘)
 
 ## Updates
 
-From version 1.2, Gestures+ updates itself. It checks for a new version every few hours and installs it while your Mac isn't being used. You can turn this off with **Automatic updates** under **General**, or check yourself with **Gestures+ › Check for Updates…** in the menu bar while its window is open.
+From version 1.3, Gestures+ updates itself. It checks for a new version every few hours and installs it while your Mac isn't being used. You can turn this off with **Automatic updates** under **General**, or check yourself with **Gestures+ › Check for Updates…** in the menu bar while its window is open.
 
-If you have version 1.0 or 1.1, download the latest version once to get this.
+If you have version 1.2 or earlier, download the latest version once to get this.
 
 ## Questions
 
