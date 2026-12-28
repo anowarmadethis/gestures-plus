@@ -41,6 +41,12 @@ These are the gestures it starts with. Hold **Option (⌥)** and **Command (⌘)
 4. Go to **System Settings › Privacy & Security**, scroll down and click **Open Anyway**. You only do this once.
 5. In Gestures+, click **Open Settings** and turn on **Gestures+** under **Accessibility**.
 
+## Updates
+
+From version 1.2, Gestures+ updates itself. It checks for a new version every few hours and installs it while your Mac isn't being used. You can turn this off with **Automatic updates** under **General**, or check yourself with **Gestures+ › Check for Updates…** in the menu bar while its window is open.
+
+If you have version 1.0 or 1.1, download the latest version once to get this.
+
 ## Questions
 
 ### Why does it need Accessibility access?
@@ -49,7 +55,7 @@ To keep the pointer still and stop the page scrolling while you make a gesture, 
 
 ### Does it collect anything?
 
-No. Gestures+ doesn't connect to the internet, and your settings stay on your Mac.
+No, and your settings stay on your Mac. Gestures+ only goes online to check this GitHub page for a new version, and it doesn't send anything about you or your settings. Turn off **Automatic updates** and it stops checking.
 
 ### Does it work with external displays?
 
